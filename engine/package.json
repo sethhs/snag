@@ -1,0 +1,10 @@
+{
+  "name": "snag-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BPM and key detection for Snag",
+  "license": "AGPL-3.0-only",
+  "dependencies": {
+    "essentia.js": "^0.1.3"
+  }
+}
